@@ -1,5 +1,10 @@
 # Pi benchmark results
 
+- [Pi v1.3.0–v1.7.0 comparison](https://github.com/rkoeze/pi_benchmarks/wiki/Pi-Minor-Release-Comparison): same RPC workload, SVG charts, and full reports for all five releases.
+- [HTML report index](https://rkoeze.github.io/pi_benchmarks/)
+
+## Historical benchmark survey
+
 Recorded on **Pi 1.7.0 (`b9aae3596`), Node v22.23.2, macOS arm64**. These are historical results, not measurements of the current submodule revision. The fixtures use synthetic input and no real model provider.
 
 ## Coding-agent RPC baseline
