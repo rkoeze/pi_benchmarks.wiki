@@ -1,1 +1,1 @@
-[Heap usage reports](https://rkoeze.github.io/pi_benchmarks/)
+[Heap usage reports](https://torrijas.net/pi-benchmarks/)
