@@ -1,5 +1,7 @@
 # Heap usage reports
 
+For latency and throughput on the same workload without heap profiling, see the [RPC timing comparison](https://github.com/rkoeze/pi_benchmarks/wiki/Pi-RPC-Timing-Comparison).
+
 Pi v1.3.0–v1.7.0 · 2026-12-02 (UTC) · Node v22.23.2, macOS 26.6.2 arm64
 
 Each release ran 2,000 prompts, 4,000 model turns, and 2,000 synthetic 8 KiB tool results with the faux provider. Each run recorded V8 GC events and heap samples in the same process without forcing garbage collection.
